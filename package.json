@@ -9,7 +9,7 @@
   "repository": {
     "url": "https://github.com/mzbac/auto-i18n-transform-react-intl"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@babel/core": "^7.17.7",
     "@babel/helper-plugin-utils": "^7.16.7",
